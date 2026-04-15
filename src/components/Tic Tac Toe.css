@@ -1,0 +1,61 @@
+body {
+  background: #1f1f3a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.game {
+  text-align: center;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 15px;
+  justify-content: center;
+}
+
+.cell {
+  width: 90px;
+  height: 90px;
+  background: #2d2d50;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cell:hover {
+  background: #3a3a6a;
+}
+
+.reset {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #4a4a8a;
+  color: white;
+  cursor: pointer;
+}
+
+.reset:hover {
+  background: #5a5aa0;
+}
